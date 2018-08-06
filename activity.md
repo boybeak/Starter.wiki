@@ -37,4 +37,4 @@ This must work with [Drag-Exit](https://github.com/boybeak/Starter#drag-exit--) 
 implementation 'com.github.boybeak:drag-exit:x.y.z'
 ```
 This activity support **Left Edge Drag Exit Gesture**
-It has one subclass [DragExitToolbarActivity]() with an existing Toolbar supported.
+It has one subclass [DragExitToolbarActivity](https://github.com/boybeak/Starter/blob/master/starter/src/main/java/com/github/boybeak/starter/activity/DragExitToolbarActivity.kt) with an existing Toolbar supported.
