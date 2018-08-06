@@ -2,7 +2,7 @@
 
 ## BaseActivity
 **BaseActivity** is inherits AppCompatActivity and implements ILife interface.
-#### Why use BaseActivity
+### Why use BaseActivity
 1. Quickly set supportActionBar with back arrow and finish. Source code as below:
 ```kotlin
 fun setSupportActionBar (toolbar: Toolbar?, backEnable: Boolean) {
