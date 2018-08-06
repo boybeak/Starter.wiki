@@ -19,4 +19,4 @@ Router.with(view)
 Quick for start activity.
 
 ## Memory
-get Memory usage info helper class.
+Get Memory usage info helper class.
