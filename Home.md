@@ -1,5 +1,5 @@
 > This is a detail tutorial for **Starter**
-* [activity]()
+* [activity](https://github.com/boybeak/Starter/wiki/activity)
 * [adapter]()
 * [broadcast]()
 * [fragment]()
