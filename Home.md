@@ -1,0 +1,10 @@
+> This is a detail tutorial for **Starter**
+* [activity]()
+* [adapter]()
+* [broadcast]()
+* [fragment]()
+* [mvc]()
+* [retrofit]()
+* [utils]()
+* [widget]()
+* [others]()
