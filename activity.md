@@ -25,3 +25,16 @@ fun showEmptyView(@DrawableRes icon: Int, @StringRes title: Int, @StringRes mess
 ```
 3. ILife interface make net request more safe.
 This works with [SafeCallback]() and [SafeListCallback]()
+
+## ToolbarActivity
+A Subclass of BaseActivity with a Toolbar. It has 2 subclasses ToolbarViewPagerActivity and SrlRvActivity.
+* ToolbarViewPagerActivity - ViewPager inside.
+* SrlRvActivity - SwipeRefreshLayout and RecyclerView inside.
+
+## BaseDragExitActivity
+This must work with [Drag-Exit](https://github.com/boybeak/Starter#drag-exit--) library. Add this library in your dependencies like this:
+```groovy
+implementation 'com.github.boybeak:drag-exit:x.y.z'
+```
+This activity support **Left Edge Drag Exit Gesture**
+It has one subclass [DragExitToolbarActivity]() with an existing Toolbar supported.
