@@ -99,4 +99,4 @@ This is a build-in styled footer adapter. This can satisfy most of your need.
 The build-in [Footer](https://github.com/boybeak/Starter/blob/master/starter/src/main/java/com/github/boybeak/starter/adapter/footer/Footer.java) class has 4 states: **LOADING**, **SUCCESS**, **FAILED** and **EMPTY**. You can change the state by 4 methods of FooterAdapter: _notifyLoadingFooter_, _notifySuccessFooter_, _notifyFailedFooter_ and _notifyEmptyFooter_.
 
 ## DataChange
-This is a replacement of adapter's notify-XXX-(insert, remove, change). Just call autoNotify when using **DataBindingAdapter** if it can.
+This is a replacement of adapter's notify-(Item, Range)-(Insert, Remove, Change). Just call autoNotify when using **DataBindingAdapter** if it can.
